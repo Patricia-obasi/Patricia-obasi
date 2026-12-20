@@ -1,6 +1,6 @@
 # Hi, I'm Patricia 👋
 
-*Aspiring Data & Financial Analyst
+Aspiring Data & Financial Analyst
 
 I turn data into actionable insights that support smarter business decisions.
 
