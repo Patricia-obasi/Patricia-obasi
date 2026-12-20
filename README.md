@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Patricia 👋
 
-<!--
-**Patricia-obasi/Patricia-obasi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+*Aspiring Data & Financial Analyst
 
-Here are some ideas to get you started:
+I turn data into actionable insights that support smarter business decisions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+*Currently working on:* A logistics operations analysis in Power BI, identifying which operational areas are hurting efficiency and where the business can improve. The dashboard tracks on-time delivery, fuel efficiency, idle time, and maintenance cost to show operations managers where to act.
+
+### 🛠️ Skills
+- Microsoft Excel
+- SQL
+- Power BI
+
+### 📊 Areas of Interest
+- Financial Analytics
+- Data Analytics
+- Business Intelligence
+- Data-Driven Decision Making
+
+### 🤝 Let's Connect
+- *LinkedIn:* https://www.linkedin.com/in/patricia-obasi-1470762aa/
+- *Email:* obasipatricia2000@gmail.com
+
+📊 Open to data analytics and financial analytics opportunities, including internships and remote roles.
